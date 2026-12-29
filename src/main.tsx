@@ -165,7 +165,7 @@ const reveal = {
 function keep(text: string) {
   return text
     .replace(/\b(в|с|к|о|об|и|а|но|на|по|из|от|до|за|для|при|или)\s+/gi, "$1\u00a0")
-    .replace(/60 минут/g, "60\u00a0минут")
+    .replace(/55 минут/g, "55\u00a0минут")
     .replace(/4000 ₽/g, "4000\u00a0₽")
     .replace(/клинический психолог/gi, (match) => match.replace(" ", "\u00a0"))
     .replace(/личная терапия/gi, (match) => match.replace(" ", "\u00a0"))
@@ -517,7 +517,7 @@ function Price() {
         <div>
           <span className="eyebrow">Стоимость</span>
           <h2>Онлайн-консультация</h2>
-          <p>{keep("60 минут. После заявки я свяжусь с вами, чтобы согласовать время и формат первой встречи.")}</p>
+          <p>{keep("55 минут. После заявки я свяжусь с вами, чтобы согласовать время и формат первой встречи.")}</p>
         </div>
         <div className="price-value">4000&nbsp;₽</div>
         <CTA />
